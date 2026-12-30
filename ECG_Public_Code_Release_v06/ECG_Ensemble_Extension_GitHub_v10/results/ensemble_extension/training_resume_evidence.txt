@@ -1,0 +1,49 @@
+Checkpoint recovery evidence
+
+Original ablation notebook recovery check (verbatim output excerpt):
+===== TRAINING RECOVERY =====
+
+Seed 123 | A00
+STATUS: COMPLETED
+ ID Experiment  Seed  Parameters  Best_Epoch    AUROC    AUPRC       F1  Training_Minutes
+A00   Full M11   123      636202          10 0.930468 0.814994 0.734339         10.129459
+
+Seed 123 | A04
+STATUS: RESUMABLE
+Last logged epoch: 11
+Best logged AUROC: 0.927959784274836
+
+Seed 2026 | A00
+STATUS: NOT STARTED
+
+Seed 2026 | A04
+STATUS: NOT STARTED
+
+RECOVERY CHECK COMPLETED
+
+Additional ensemble extension notebook: start and completion messages (verbatim) with consecutive epoch checks.
+M09 | seed 123 | starting epoch 1 | 473,989 parameters
+Epochs recorded consecutively: 1–26 (26 epochs).
+COMPLETED M09 | Seed 123 | Best AUROC 0.929919
+
+M10 | seed 123 | starting epoch 1 | 1,394,950 parameters
+Epochs recorded consecutively: 1–24 (24 epochs).
+COMPLETED M10 | Seed 123 | Best AUROC 0.925082
+
+M11 | seed 123 | starting epoch 1 | 636,202 parameters
+Epochs recorded consecutively: 1–25 (25 epochs).
+COMPLETED M11 | Seed 123 | Best AUROC 0.929200
+
+M09 | seed 2026 | starting epoch 1 | 473,989 parameters
+Epochs recorded consecutively: 1–26 (26 epochs).
+COMPLETED M09 | Seed 2026 | Best AUROC 0.930704
+
+M10 | seed 2026 | starting epoch 1 | 1,394,950 parameters
+Epochs recorded consecutively: 1–28 (28 epochs).
+COMPLETED M10 | Seed 2026 | Best AUROC 0.928375
+
+M11 | seed 2026 | starting epoch 1 | 636,202 parameters
+Epochs recorded consecutively: 1–20 (20 epochs).
+COMPLETED M11 | Seed 2026 | Best AUROC 0.929634
+
+The original recovery environment JSON retained under MultiSeed_Architecture_Study documents the A04 seed-123 recovery after the runtime transition. One of 18 ablation runs is documented as checkpoint-resumed. The extension logs show zero of six new constituent fits required checkpoint resumption. These are log-based observations, not proof of bitwise continuity across environments.

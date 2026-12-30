@@ -1,0 +1,12 @@
+{
+  "cuda": "13.0",
+  "cudnn": 92400,
+  "cudnn_allow_tf32": true,
+  "deterministic": true,
+  "gpu": "Tesla T4",
+  "matmul_allow_tf32": false,
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130"
+}

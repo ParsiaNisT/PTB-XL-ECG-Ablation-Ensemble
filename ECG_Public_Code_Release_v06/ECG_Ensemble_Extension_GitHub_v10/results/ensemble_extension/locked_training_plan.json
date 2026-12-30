@@ -1,0 +1,44 @@
+{
+  "batch_size": 64,
+  "checkpoint_selection": "Strictly best validation macro AUROC; first epoch wins ties",
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "device": "single Tesla T4",
+  "epochs": 60,
+  "gradient_clip_norm": 1.0,
+  "loss": "BCEWithLogitsLoss; training negative/positive weights",
+  "lr": 0.0005,
+  "models": [
+    "M09",
+    "M10",
+    "M11"
+  ],
+  "note": "Retrospective additional-seed check on the previously evaluated internal test, not a new independent test.",
+  "optimizer": "AdamW",
+  "parameters": {
+    "M09": 473989,
+    "M10": 1394950,
+    "M11": 636202
+  },
+  "patience": 12,
+  "precision": "CUDA FP16 autocast+GradScaler training; FP32 validation",
+  "scheduler": "ReduceLROnPlateau(max,factor=0.5,patience=4)",
+  "seeds": [
+    123,
+    2026
+  ],
+  "threshold": 0.5,
+  "train_val_sha256": {
+    "X_train": "63c1cb9e3ae04d66f604b7291d5af2fa69681993cd25b2a76ffbced16f675b45",
+    "X_val": "c18a1026f6fe7fdc61bb016833655e193b275433d54cc130b4075b0bc84f1146",
+    "y_train": "ff814b0b1c4f40e726888fa17385c1e4a6b049a39311a1bf063e2cc269144be9",
+    "y_val": "7e4e3e69b072f727c4e3c3a2b1b6948108028b1607a149298edc44eb1c571eed"
+  },
+  "version": "extension-v1",
+  "weight_decay": 0.001
+}

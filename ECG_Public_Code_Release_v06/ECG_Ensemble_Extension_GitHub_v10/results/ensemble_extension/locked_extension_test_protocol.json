@@ -1,0 +1,114 @@
+{
+  "X_test_sha256": "8205f2754f15ce61df9d286c09ebcd8a5f35307c6fbcbde2b291f5c6aa2b289f",
+  "batch_size": 64,
+  "checkpoints": [
+    {
+      "Model": "M09",
+      "Seed": 42,
+      "checkpoint": "Full_M09_Inception_Seed42/best_model.pth",
+      "sha256": "994e82ccffba5dac9eeafca1399b2bf6311b6a7777e4b6475201f041fe382410",
+      "val_path": "Full_M12_Ensemble/M09_val_predictions.npy",
+      "val_sha256": "d9e1a14d14fbf8232ce5bd4c1d3d0ee4648346ba6fe1bdafa9416e0536c47fac"
+    },
+    {
+      "Model": "M10",
+      "Seed": 42,
+      "checkpoint": "Full_M10_BiLSTM_Attention_Seed42/best_model.pth",
+      "sha256": "dd6301ae06d39ac57facbfdf40a9a3e748546a82f841790eaa51b0fee72ee0cb",
+      "val_path": "Full_M12_Ensemble/M10_val_predictions.npy",
+      "val_sha256": "76a744cae3ffc4e44db743845fbcdb2a85c16a948accf9f559e6302df09bd478"
+    },
+    {
+      "Model": "M11",
+      "Seed": 42,
+      "checkpoint": "Full_M11_Hybrid_Seed42/best_model.pth",
+      "sha256": "5e95be556696cceb68f37ae76517e0d8a15340a5799aa40619778e0465117430",
+      "val_path": "Full_M12_Ensemble/M11_val_predictions.npy",
+      "val_sha256": "a6bca0508df01df75db3169de6ff20947f3ae94aba8854da3dbd3c2766e24b0a"
+    },
+    {
+      "Model": "M09",
+      "Seed": 123,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_123/M09/best_model.pth",
+      "sha256": "fc498f8ec0ff480167630969abba5e686f3f044922e78ce78d38d77aa514420b",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_123/M09/best_val_predictions.npy",
+      "val_sha256": "c889877a58bd63c0080d3b7cf6fff0979128de63f2d94a8ee9db057821ef0bed"
+    },
+    {
+      "Model": "M10",
+      "Seed": 123,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_123/M10/best_model.pth",
+      "sha256": "fad6397e08c366b34b395424ea2cde16f42cfbe1c28955ad01d27195bc7e2534",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_123/M10/best_val_predictions.npy",
+      "val_sha256": "c9f030b15f4dc541f3ac6cdbb78a0d5323de3e8ee2f6fc766cef36d68aaa435a"
+    },
+    {
+      "Model": "M11",
+      "Seed": 123,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_123/M11/best_model.pth",
+      "sha256": "b83021b884ea9ab1489ee48efa4921004a119b403ab20a3f2d0460ad7d455c02",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_123/M11/best_val_predictions.npy",
+      "val_sha256": "688233aeac7710c33a86b467f8780d285d843fa6b9013fb55ea40d990497e348"
+    },
+    {
+      "Model": "M09",
+      "Seed": 2026,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_2026/M09/best_model.pth",
+      "sha256": "a28d48802c4edece368a7902eda93db2321f0c64c566592351b31f2428daca34",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_2026/M09/best_val_predictions.npy",
+      "val_sha256": "24bfad8e48eaf7b0f923078474091e3a5c3599d4e3988910cc352731b98c7f01"
+    },
+    {
+      "Model": "M10",
+      "Seed": 2026,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_2026/M10/best_model.pth",
+      "sha256": "c2fa584f69e9cad5b44018ff9b53935ee41441159a52effa5854ddba48bf2548",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_2026/M10/best_val_predictions.npy",
+      "val_sha256": "f922935557f1e50e751a42445b92ed82fb48b0cb390a8f060bfb987b81cf7e3e"
+    },
+    {
+      "Model": "M11",
+      "Seed": 2026,
+      "checkpoint": "Ensemble_MultiSeed_Extension/Seed_2026/M11/best_model.pth",
+      "sha256": "e2e29f168af011ae27346d30fd1ba3ad1c1768d20ec177bdf5f9a03b684eb353",
+      "val_path": "Ensemble_MultiSeed_Extension/Seed_2026/M11/best_val_predictions.npy",
+      "val_sha256": "17f6b6a29eb984a28dcd85ba76ab5427001664680a3aa26772518b1255d78c43"
+    }
+  ],
+  "class_order": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "ensembles": {
+    "M09+M11": [
+      "M09",
+      "M11"
+    ],
+    "M12": [
+      "M09",
+      "M10",
+      "M11"
+    ],
+    "weights": "equal arithmetic probability means within seed"
+  },
+  "note": "Previously evaluated internal test: post hoc seed sensitivity; no claim of untouched external confirmation. No test-based model selection.",
+  "original_protocol_sha256": "e41cfaa3125cf6059380141c428634db28e5dad265ea03bc353b0c0359a7e443",
+  "precision": "FP32; autocast disabled; TF32 disabled",
+  "primary_patients": 1789,
+  "primary_records": 2045,
+  "secondary_patients": 1877,
+  "secondary_records": 2158,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "test_manifest_sha256": "5b8692fd64c88d30e0091735c97ab0560ec76fba4cf9e6bee011c29c5f237bc9",
+  "threshold": 0.5,
+  "threshold_rule": ">=",
+  "training_plan_sha256": "ca02a3920060923087c07d8850be576a9e33a453328f64fe2bdd6ea2cf88a67c",
+  "y_test_sha256": "9bb4cc437110bdf062e9e69e048494298967a586cba4b7ddca85fd24db78ecb6"
+}
