@@ -1,0 +1,11 @@
+# Core packages; not an exact historical environment lock.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+wfdb
+matplotlib
+tqdm
+requests
+PyWavelets
